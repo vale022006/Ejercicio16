@@ -1,0 +1,86 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTENEDOR CENTRADO */
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.dropdown-container {
+    width: 320px;
+    padding: 30px;
+    border: 2px solid #000;
+    border-radius: 20px;
+}
+
+/* DROPDOWN */
+.dropdown {
+    width: 100%;
+    position: relative;
+}
+
+/* BOTÓN PRINCIPAL */
+.dropdown-selected {
+    border: 2px solid #000;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    background: #fff;
+    user-select: none;
+    font-size: 16px;
+}
+
+.arrow {
+    font-size: 15px;
+}
+
+/* LISTA */
+.dropdown-list {
+    display: none;
+    position: relative;   /* ➜ PARA QUE NO SE SALGA DEL CONTENEDOR */
+    width: 100%;
+    margin-top: 10px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    list-style: none;
+    padding: 0;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* ITEMS */
+.dropdown-list li {
+    padding: 14px;
+    border-bottom: 2px solid #ccc;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.dropdown-list li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-list li:hover {
+    background: #f5f5f5;
+}
+
+/* MARCAR SELECCIONADO */
+.selected-item {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.selected-item::after {
+    content: "●";
+    font-size: 16px;
+}
